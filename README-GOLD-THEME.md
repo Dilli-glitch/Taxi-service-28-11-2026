@@ -1,0 +1,3 @@
+# PondyRide white and gold theme
+Copy project files over your existing project after making a backup. Keep public/images and your own public/images/hero.png. If starting fresh, copy public/image/hero-example.png to public/images/hero.png. The example is the earlier uploaded taxi artwork and contains CityRide branding. Use a PondyRide-branded image before publication.
+Run npm install if needed, npm run dev, and npm run build to verify production. Set SITE_URL to your real domain for indexing. The homepage booking starts with four fields and expands to the full WhatsApp enquiry; it is not a live availability search. Review all service claims and testimonials before publishing.

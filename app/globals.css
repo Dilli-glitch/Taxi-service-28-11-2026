@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,300;0,400;0,700;1,300;1,700&family=DM+Sans:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+@theme { --color-gold: #ffda6a; --color-navy: #141414; }
+html { scroll-behavior: smooth; }
+body { background:#fff; color:#111827; font-family:"DM Sans",sans-serif; }
+@layer components {
+.wrap { @apply mx-auto max-w-7xl px-5 sm:px-8; }
+.btn { @apply inline-flex items-center justify-center rounded-xl bg-[#ffc400] px-5 py-3 font-bold text-white transition hover:bg-[#e6a900] focus-visible:outline-2 focus-visible:outline-offset-4; }
+.btn-dark { @apply inline-flex items-center justify-center rounded-xl bg-navy px-5 py-3 font-bold text-white hover:bg-slate-700; }
+.field { @apply flex min-w-0 flex-col gap-1.5 text-xs font-bold uppercase tracking-wide text-slate-600; }
+.field input,.field select { @apply w-full min-w-0 rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-sm font-normal normal-case tracking-normal text-navy outline-none focus:border-[#e6a000] focus:ring-2 focus:ring-[#fff1c5]; }
+.tile { @apply rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-[#e6a000] hover:shadow-md; }
+.section { @apply py-12 sm:py-16; }
+}

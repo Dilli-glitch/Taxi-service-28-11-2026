@@ -1,0 +1,6 @@
+"use client";
+import Link from 'next/link';
+import {useState} from 'react';
+import {usePathname} from 'next/navigation';
+const links=[['/','Home'],['/#fleet','Fleet'],['/popular-cities','Routes'],['/vehicles','Services'],['/about','About'],['/blog','Blog'],['/contact','Contact']];
+export default function OriginalNav(){const [open,setOpen]=useState(false);const pathname=usePathname();return <nav id="navbar" aria-label="Main navigation"><div className="pondy-container"><div className="nav-inner"><Link href="/" className="logo"><img src="/images/logo.png" alt="PondyRide Logo" className="logo-img"/></Link><ul className="nav-links">{links.map(([href,label])=><li key={href}><Link href={href} aria-current={href===pathname?'page':undefined}>{label}</Link></li>)}</ul><div className="nav-cta"><Link href="/#booking" className="btn-sunset">Book Now</Link></div><button className="hamburger" type="button" aria-label="Menu" aria-controls="mobile-navigation" aria-expanded={open} onClick={()=>setOpen(!open)}><span/><span/><span/></button></div></div><div id="mobile-navigation" inert={!open} className={'mobile-menu '+(open?'open':'')}>{links.map(([href,label])=><Link key={href} href={href} onClick={()=>setOpen(false)}>{label}</Link>)}<Link href="/#booking" onClick={()=>setOpen(false)}>Book Now</Link></div></nav>}

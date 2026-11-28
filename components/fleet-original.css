@@ -1,0 +1,98 @@
+.fleet-section {
+  --ocean:       #946000;
+  --deep:        #765000;
+  --aqua:        #e6a000;
+  --aqua-light:  #ffda6a;
+  --mint:        #fff1c5;
+  --sunset:      #ffc400;
+  --sunset-hot:  #e6a900;
+  --sunset-glow: #ffb000;
+  --sand:        #fffbef;
+  --dark:        #141414;
+  --dark-soft:   #252525;
+  --text:        #252525;
+  --muted:       #62636a;
+  --white:       #FFFFFF;
+  --card-bg:     rgba(255,255,255,0.95);
+  --glass:       rgba(255,255,255,0.12);
+  --glass-border:rgba(255,255,255,0.25);
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 24px;
+  --r-xl: 40px;
+
+  --shadow-card: 0 8px 40px rgba(0,55,100,0.13);
+  --shadow-btn:  0 8px 28px rgba(244,101,26,0.42);
+  --shadow-deep: 0 24px 80px rgba(2,30,70,0.2);
+  --transition:  all 0.3s cubic-bezier(0.4,0,0.2,1);
+
+  --space-xs: clamp(8px,  2vw, 12px);
+  --space-sm: clamp(12px, 3vw, 18px);
+  --space-md: clamp(16px, 4vw, 26px);
+  --space-lg: clamp(32px, 6vw, 60px);
+  --space-xl: clamp(48px, 8vw, 90px);
+}
+.fleet-section .eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'Syne', sans-serif; font-size: clamp(0.62rem,1.8vw,0.72rem);
+  font-weight: 700; letter-spacing: 3.5px; text-transform: uppercase;
+  color: var(--aqua); margin-bottom: 14px;
+}
+.fleet-section .eyebrow::before, .fleet-section .eyebrow::after {
+  content: ''; display: block; width: clamp(14px,3vw,24px); height: 1.5px; background: var(--aqua);
+}
+.fleet-section .section-title {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.5rem, 4.5vw, 3.2rem);
+  font-weight: 700; line-height: 1.15; color: var(--dark);
+}
+.fleet-section .section-title em { font-style: italic; color: var(--ocean); }
+.fleet-section .section-sub {
+  font-size: clamp(0.88rem, 2.2vw, 1.05rem);
+  color: var(--muted); line-height: 1.75;
+  max-width: 520px; margin-top: 14px;
+}
+.fleet-section { padding:var(--space-xl) 0; background:linear-gradient(180deg,#fffbf0 0%,var(--white) 100%); }
+.fleet-section .fleet-header { text-align:center; margin-bottom:clamp(30px,6vw,50px); }
+.fleet-section .fleet-header .eyebrow { justify-content:center; }
+.fleet-section .fleet-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap: clamp(16px,3vw,30px); }
+.fleet-section .fleet-card { background:var(--white); border-radius:clamp(14px,2.5vw,20px); border:1.5px solid #eee7d6; overflow:hidden; box-shadow:var(--shadow-card); transition:var(--transition); position:relative; }
+.fleet-section .fleet-card:hover { transform:translateY(-5px); box-shadow:0 20px 60px rgba(0,55,100,.18); }
+.fleet-section .fleet-card.featured { border-color:var(--aqua); }
+.fleet-section .fleet-card.featured-bus { border-color:#946000; }
+.fleet-section .fleet-card.featured-traveller { border-color:#d99b00; }
+.fleet-section .fleet-card-image { height:clamp(150px,22vw,200px); position:relative; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.fleet-section .fleet-card-image.etios-bg { background:linear-gradient(135deg,#fff3cf 0%,#ffe59a 100%); }
+.fleet-section .fleet-card-image.innova-bg { background:linear-gradient(135deg,#fff5d7 0%,#ffe7a0 100%); }
+.fleet-section .fleet-card-image.bus-bg { background:linear-gradient(135deg,#fff5d7 0%,#ffe7a0 100%); }
+.fleet-section .fleet-card-image.traveller-bg { background:linear-gradient(135deg,#fff5d7 0%,#ffe7a0 100%); }
+.fleet-section .fleet-car-img { width:100%; max-width:360px; height:auto; object-fit:contain; padding:10px; }
+.fleet-section .fleet-badge { position:absolute; top:12px; left:12px; padding:4px 11px; border-radius:20px; font-size:clamp(0.6rem,1.3vw,0.67rem); font-weight:800; letter-spacing:1.5px; text-transform:uppercase; }
+.fleet-section .badge-popular { background:var(--ocean); color:white; }
+.fleet-section .badge-premium { background:linear-gradient(135deg,var(--sunset),var(--sunset-glow)); color:white; }
+.fleet-section .badge-group { background:linear-gradient(135deg,#946000,#765000); color:white; }
+.fleet-section .badge-traveller { background:linear-gradient(135deg,#d99b00,#946000); color:white; }
+.fleet-section .seats-badge { position:absolute; bottom:12px; right:12px; background:rgba(255,255,255,.85); backdrop-filter:blur(6px); padding:4px 10px; border-radius:20px; font-size:clamp(0.66rem,1.4vw,0.73rem); font-weight:600; color:var(--dark); }
+.fleet-section .fleet-body { padding:clamp(14px,3vw,22px); }
+.fleet-section .fleet-name { font-family:'Syne',sans-serif; font-size:clamp(1.05rem,2.5vw,1.3rem); font-weight:800; color:var(--dark); margin-bottom:3px; }
+.fleet-section .fleet-type { font-size:clamp(0.74rem,1.8vw,0.8rem); color:var(--muted); margin-bottom:14px; }
+.fleet-section .fleet-features { display:flex; flex-direction:column; gap:8px; margin-bottom:18px; }
+.fleet-section .fleet-feat { display:flex; align-items:center; gap:9px; font-size:clamp(0.8rem,1.8vw,0.86rem); color:#445; }
+.fleet-section .feat-check { width:19px; height:19px; border-radius:50%; background:linear-gradient(135deg,var(--aqua),var(--ocean)); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:9px; color:white; }
+.fleet-section .feat-check.purple { background:linear-gradient(135deg,#d99b00,#946000); }
+.fleet-section .feat-check.green { background:linear-gradient(135deg,#ffcc38,#d99b00); }
+.fleet-section .fleet-book-btn { width:100%; padding:clamp(11px,2.5vw,13px); border-radius:var(--r-md); font-family:'Syne',sans-serif; font-size:clamp(0.82rem,2vw,0.88rem); font-weight:800; letter-spacing:.3px; transition:var(--transition); }
+.fleet-section .fleet-book-btn.ocean-btn { background:linear-gradient(135deg,var(--deep),var(--ocean)); color:white; box-shadow:0 6px 24px rgba(0,55,100,.25); }
+.fleet-section .fleet-book-btn.sunset-btn { background:linear-gradient(135deg,var(--sunset),var(--sunset-glow)); color:white; box-shadow:var(--shadow-btn); }
+.fleet-section .fleet-book-btn.purple-btn { background:linear-gradient(135deg,#946000,#765000); color:white; box-shadow:0 6px 24px rgba(123,94,167,.3); }
+.fleet-section .fleet-book-btn.green-btn { background:linear-gradient(135deg,#d99b00,#946000); color:white; box-shadow:0 6px 24px rgba(16,185,129,.3); }
+.fleet-section .fleet-book-btn:hover { transform:translateY(-2px); }
+
+.fleet-section {font-family:'DM Sans',sans-serif;color:var(--text);}
+.fleet-section .fleet-container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(14px,4vw,32px);}
+.fleet-section .section-sub{margin:14px auto 0;text-align:center;}
+.fleet-section .fleet-book-btn{display:block;text-align:center;text-decoration:none;}
+.fleet-section .fleet-car-img{display:block;}
+@media(max-width:700px){.fleet-section .fleet-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto;}}
+@media(hover:none),(prefers-reduced-motion:reduce){.fleet-section .fleet-card:hover,.fleet-section .fleet-book-btn:hover{transform:none;}}
